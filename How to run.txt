@@ -1,0 +1,3 @@
+cd to CLI app directory using terminal - Command- (cd CLI app)
+run GuiApp.py using terminal - Command- (python GuiApp.py)
+In GUI interface upload images present in the train/non_weed or train/non_weed
